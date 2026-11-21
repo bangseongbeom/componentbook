@@ -9,10 +9,6 @@ export default defineConfig({
       dedupe: ['waku'],
     },
 
-    optimizeDeps: {
-      exclude: ['lucide-react'],
-    },
-
     plugins: [tailwindcss(), fumadocsMdx()],
   },
 });

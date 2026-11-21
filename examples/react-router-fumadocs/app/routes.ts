@@ -5,7 +5,6 @@ export default [
   route('docs/*', 'routes/docs.tsx'),
   route('api/search', 'routes/search.ts'),
   route('og/docs/*', 'routes/og.docs.tsx'),
-  route('dashboard', 'routes/dashboard.tsx'),
 
   route('*', 'routes/not-found.tsx'),
   route('llms.txt', 'routes/llms.txt.ts'),

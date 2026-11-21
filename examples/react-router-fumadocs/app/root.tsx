@@ -12,7 +12,6 @@ import './app.css';
 import NotFound from './routes/not-found';
 import { isMarkdownPreferred } from 'fumadocs-core/negotiation';
 import { docsLlms } from '@/lib/source';
-import { TooltipProvider } from '@/components/ui/tooltip';
 
 export const links: Route.LinksFunction = () => [
   { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
@@ -37,9 +36,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <Links />
       </head>
       <body className="flex flex-col min-h-screen">
-        <RootProvider>
-          <TooltipProvider>{children}</TooltipProvider>
-        </RootProvider>
+        <RootProvider>{children}</RootProvider>
         <ScrollRestoration />
         <Scripts />
       </body>
